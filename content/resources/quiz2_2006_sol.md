@@ -4,6 +4,8 @@ description: ''
 file: /courses/3-15-electrical-optical-magnetic-materials-and-devices-fall-2006/bbc013663892badce2e11d317abf5dba_quiz2_2006_sol.pdf
 file_size: 156955
 file_type: application/pdf
+hide_download: true
+hide_download_original: null
 learning_resource_types: []
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
 ocw_type: OCWFile

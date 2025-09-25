@@ -5,6 +5,8 @@ description: This resource contains problem set 7 on electrical, optical and mag
 file: /courses/3-15-electrical-optical-magnetic-materials-and-devices-fall-2006/dec127c3eeeb60d44845f8403e83c7e3_ps7.pdf
 file_size: 35411
 file_type: application/pdf
+hide_download: true
+hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

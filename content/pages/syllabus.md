@@ -2,6 +2,8 @@
 content_type: page
 description: This section provides information about course assignments, grading criteria,
   and educational objectives and outcomes.
+hide_download: true
+hide_download_original: null
 learning_resource_types: []
 ocw_type: CourseSection
 title: Syllabus

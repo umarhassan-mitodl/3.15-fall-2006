@@ -5,6 +5,8 @@ description: This section contains solutions to questions from Sample Exam 2 of 
 file: /courses/3-15-electrical-optical-magnetic-materials-and-devices-fall-2006/b8bab655d2634f9c1b22ecebc5ddeb51_prac_exam2sol.pdf
 file_size: 148162
 file_type: application/pdf
+hide_download: true
+hide_download_original: null
 learning_resource_types:
 - Exams
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

@@ -5,6 +5,8 @@ description: 'Lecture notes covering the following topics: carrier drift, diffus
 file: /courses/3-15-electrical-optical-magnetic-materials-and-devices-fall-2006/b04f645a60771cb6e553fa9f612254a9_lecture2.pdf
 file_size: 75822
 file_type: application/pdf
+hide_download: true
+hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

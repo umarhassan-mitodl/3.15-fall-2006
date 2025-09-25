@@ -5,6 +5,8 @@ description: This resource contains solutions to problem set 5 based on lasers a
 file: /courses/3-15-electrical-optical-magnetic-materials-and-devices-fall-2006/10d7ad29082d12c0ce819ff6f768cbed_ps5_solution.pdf
 file_size: 138849
 file_type: application/pdf
+hide_download: true
+hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
