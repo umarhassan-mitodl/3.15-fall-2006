@@ -4,6 +4,8 @@ description: Lecture notes covering how transformers and DC motors work.
 file: /courses/3-15-electrical-optical-magnetic-materials-and-devices-fall-2006/4ea9700f3801a78718a8ccb0e981bd05_lecture19_21.pdf
 file_size: 100472
 file_type: application/pdf
+hide_download: true
+hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

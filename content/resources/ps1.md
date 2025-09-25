@@ -4,6 +4,8 @@ description: This resource contains problem set 1 on semiconductor fundamentals.
 file: /courses/3-15-electrical-optical-magnetic-materials-and-devices-fall-2006/fe523d5db13a5c8f7d58a5ee06c1045e_ps1.pdf
 file_size: 54922
 file_type: application/pdf
+hide_download: true
+hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

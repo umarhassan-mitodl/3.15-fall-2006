@@ -4,6 +4,8 @@ description: This resource contains problem set 4 based on photodevices.
 file: /courses/3-15-electrical-optical-magnetic-materials-and-devices-fall-2006/0f7e691bd62091722b01170147000dbc_ps4.pdf
 file_size: 108235
 file_type: application/pdf
+hide_download: true
+hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

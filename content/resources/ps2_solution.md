@@ -5,6 +5,8 @@ description: This resource contains solutions for problems set 2 on Carriers and
 file: /courses/3-15-electrical-optical-magnetic-materials-and-devices-fall-2006/5d9ea184d37f786009a725bc8e02fb67_ps2_solution.pdf
 file_size: 251829
 file_type: application/pdf
+hide_download: true
+hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

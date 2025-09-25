@@ -5,6 +5,8 @@ description: 'Lecture notes covering the following topics: bipolar junction tran
 file: /courses/3-15-electrical-optical-magnetic-materials-and-devices-fall-2006/5d3ca8e27b90844252ee7d300b5c9c89_lecture7.pdf
 file_size: 861327
 file_type: application/pdf
+hide_download: true
+hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
